@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Configuración del control de accesos</title>
+<style>
+#frm {
+background-color: lightcyan;
+padding: 0px 10px;
+}
+table, th {
+border:1px solid black;
+}
+</style>
+</head>
+<body>
+<h1>Códigos</h1>
+<table>
+<tr>
+<th>Válidos</th>
+</tr>
+<tr><td>5611</td></tr>
+<tr><td>4566</td></tr>
+<tr><td>2346</td></tr>
+<tr><td>7562</td></tr>
+<tr><td>2159</td></tr>
+</table>
+<h1>Log</h1>
+<table style="width:400px;border: 1px solid;">
+<tr>
+<th>Fecha</th>
+<th>Hora</th>
+<th>Código</th>
+<th>Estado</th>
+</tr>
+<tr><td>02/08/2025</td><td>12:45:22</td><td>5611</td><td>Válido</td></tr>
+<tr><td>02/08/2025</td><td>13:46:22</td><td>4586</td><td>Válido</td></tr>
+<tr><td>02/08/2025</td><td>13:03:32</td><td>2135</td><td>Inválido</td></tr>
+<tr><td>02/08/2025</td><td>16:45:02</td><td>7535</td><td>Válido</td></tr>
+</table>
+<form id="frm" method="post">
+<h1>Operaciones</h1>
+<label for="codigo">Código:</label>
+<input type="number" min="0" max="9999" id="codigo" name="fname"><br><br>
+<button type="submit" formaction="/agregar">Agregar</button>
+<button type="submit" formaction="/eliminar">Eliminar</button>
+</form>
+</body>
+</html>
